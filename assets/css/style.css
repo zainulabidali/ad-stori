@@ -1,0 +1,248 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #111;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* NAVBAR */
+.navbar {
+  padding: 20px 0;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #4B1FA8;
+  font-weight: 500;
+}
+
+/* HERO */
+.hero {
+  padding: 120px 0;
+  text-align: center;
+  background: linear-gradient(135deg, #7B3FE4, #B084F9);
+  color: white;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.btn-primary {
+  background: white;
+  color: #7B3FE4;
+  padding: 12px 25px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-outline {
+  border: 2px solid white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  color: white;
+  text-decoration: none;
+  margin-left: 10px;
+}
+
+/* GRID */
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.card {
+  padding: 30px;
+  background: #f6f2ff;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.card.light {
+  background: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+/* CTA */
+.cta {
+  padding: 100px 0;
+  text-align: center;
+  background: #f6f2ff;
+}
+
+.large {
+  padding: 15px 35px;
+  font-size: 18px;
+}
+
+/* FOOTER */
+.footer {
+  padding: 30px 0;
+  text-align: center;
+  background: #4B1FA8;
+  color: white;
+}
+
+
+
+
+
+.small-hero {
+  padding: 80px 0;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.contact-form textarea {
+  min-height: 120px;
+}
+
+
+
+
+
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 55px;
+  height: 55px;
+  background: linear-gradient(135deg,#7B3FE4,#B084F9);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 24px;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  z-index: 999;
+  transition: transform 0.3s ease;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+}
+
+
+
+
+.card {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.6s ease;
+}
+
+.card.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+.stats {
+  padding: 100px 0;
+  text-align: center;
+  background: #ffffff;
+}
+
+.counter {
+  font-size: 40px;
+  color: #7B3FE4;
+  font-weight: 700;
+}
+
+.card {
+  padding: 30px;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+  text-align: center;
+  transition: all 0.6s ease;
+}body {
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+body.loaded {
+  opacity: 1;
+}
+
+.pricing {
+  padding: 100px 0;
+  text-align: center;
+}
+
+.price-card {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.price-card.highlight {
+  border: 2px solid #7B3FE4;
+  transform: scale(1.05);
+}
+
+.price-card ul {
+  list-style: none;
+  margin: 20px 0;
+}.faq {
+  padding: 80px 0;
+}
+
+.faq-item p {
+  display: none;
+  margin-top: 10px;
+}
+
+.faq-item.active p {
+  display: block;
+}

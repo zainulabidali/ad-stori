@@ -1,0 +1,14 @@
+@media(max-width: 768px) {
+
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+}
